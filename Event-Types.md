@@ -30,7 +30,6 @@ The following *Event-Types* have been implemented in the *Book-Scenario*.
 ```
 {
     NFCID: string
-    BookId: string
     ISBN: string
     title: string
     subtitle: string
