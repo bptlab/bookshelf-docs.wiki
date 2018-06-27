@@ -32,8 +32,17 @@ The following *Event-Types* have been implemented in the *Book-Scenario*.
     NFCID: string
     BookId: string
     ISBN: string
-    Title: string
-    Author: string
-    Publisher: string
+    title: string
+    subtitle: string
+    authors: string
+    publishedDate: Date
+    description: string
+    pageCount: number
+    language: string
+    printType: string
+    category: string
+    averageRating: number
+    imageUrl: string
+    infoUrl: string
 }
 ```
