@@ -31,6 +31,7 @@ The following *Event-Types* have been implemented in the *Book-Scenario*.
 {
     NFCID: string
     ISBN: string
+    /* not needed in this event, since all information are stored within chimera
     title: string
     subtitle: string
     authors: string
@@ -43,5 +44,6 @@ The following *Event-Types* have been implemented in the *Book-Scenario*.
     averageRating: number
     imageUrl: string
     infoUrl: string
+    */
 }
 ```
