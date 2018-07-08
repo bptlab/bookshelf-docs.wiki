@@ -9,7 +9,6 @@ The project setup consists of 8 components:
 * [Goodberry (LCD, NFC Scanner)](https://github.com/bptlab/goodberry)
 
 ### Goodstag
-> TODO
 1. Plug in the UHF scanning device. It should register on the Goodstag platform automatically.
 
 ### Deployment of BPT Systems
