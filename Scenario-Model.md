@@ -1,0 +1,1 @@
+In order to use the provided scenario you have to replace `(username)` and `(password)` in all `Authenticate against GoodsTag` activities by the actual credentials of your GoodsTag account.
